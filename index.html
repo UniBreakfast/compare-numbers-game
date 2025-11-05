@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head id="head">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' style='background:black'><text y='16' font-family='Trebuchet MS' font-weight='900' fill='orange'>UB</text></svg>">
+
+  <!--<link rel="stylesheet" href="reset.css">-->
+  <!--<link rel="stylesheet" href="base.css">-->
+  <link rel="stylesheet" href="style.css">
+  <!--<script type="module" src="app.js"></script>-->
+  <script src="script.js" defer></script>
+
+  <title>Compare Numbers</title>
+</head>
+
+<body id="body">
+  <section class="compare">
+    <div class="left">
+      <ul class="visual">
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+      </ul>
+
+      <output class="number">4</output>
+    </div>
+
+    <button class="choice">?</button>
+
+    <div class="right">
+      <ul class="visual">
+        <li></li>
+        <li></li>
+      </ul>
+
+      <output class="number">2</output>
+    </div>
+  </section>
+
+  <dialog class="choice-options">
+    <button> &lt; </button>
+    <button> = </button>
+    <button> &gt; </button>
+  </dialog>
+
+  <dialog class="result correct">
+    <h2>Correct!</h2>
+    <button>Next</button>
+  </dialog>
+
+  <dialog class="result wrong">
+    <h2>Wrong!</h2>
+    <button>Next</button>
+  </dialog>
+</body>
+
+</html>
